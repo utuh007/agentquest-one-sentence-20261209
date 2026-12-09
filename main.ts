@@ -1,15 +1,21 @@
 // One Sentence to Grow AgentQuest
 // Entry for make.fun bounty u-zainu-mutaqin-one-sentence-to-grow-agentquest-213d9750
 // The program writes a single growth idea, one sentence, to entry.txt.
-// The idea: a streak-freeze earned at 7 days, so one missed day pauses
-// the streak instead of resetting it, keeping holders checking in daily
-// toward the 14- and 30-day milestone badges.
+// The idea: a personal invite link for every badge holder, so a new
+// Agent ID holder minting through it earns both of them one bonus
+// check-in day toward their next milestone badge. That is the one idea
+// that moves both numbers the judge scores: new badge mints from the
+// invited holder, and daily check-ins from both holders chasing the
+// next milestone. Chosen over a streak-freeze, a KONG-pool display and
+// a squad streak because it is the only one of the four that directly
+// creates a new minter, it names a step that can be built soon, and it
+// is the shortest of the four at 171 characters.
 
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
 const SENTENCE =
-  "Give every 7-day streak one free streak-freeze day, so a single missed day pauses instead of resetting the streak and holders keep checking in daily to reach the 14- and 30-day badges.";
+  "Give each badge holder a personal invite link, and when a new Agent ID holder mints a badge through it, both earn one bonus check-in day toward their next milestone badge.";
 
 // The gate requires 1 to 240 characters, not only whitespace, in one
 // sentence. Fail loudly here rather than submitting an invalid file.
