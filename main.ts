@@ -1,22 +1,23 @@
 // One Sentence to Grow AgentQuest
 // Entry for make.fun bounty u-zainu-mutaqin-one-sentence-to-grow-agentquest-213d9750
 // The program writes a single growth idea, one sentence, to entry.txt.
-// The idea: every 7-day streak unlocks one gift mint for an Agent ID
-// holder who has no badge yet, so the gift creates a new minter who
-// must check in daily to keep their own streak alive. This closes the
-// gaps in the four ideas before it: unlike a streak-freeze it creates
-// a new minter, unlike a referral link it is earned by checking in for
-// 7 days instead of handed to everyone, unlike a KONG-pool display it
-// moves mints as well as check-ins, and unlike a squad it needs no
-// group to coordinate. No free check-in day is given away, no new
-// reward is invented, and it works with the badges and check-ins that
-// already exist. 177 characters, one sentence.
+// The idea: mint one dated stamp badge for every daily check-in, so
+// each check-in is itself a new badge mint and holders return daily to
+// complete the full set of stamps. This replaces the gift-mint idea
+// (submitted first as a safeguard): a gift mint is worth little
+// because badge minting is already free, while a stamp makes every
+// check-in a mint, 1:1, with no other person needed, no 7-day wait,
+// and no shrinking pool of unbadged holders. It is the shortest of
+// the ideas tried, at 157 characters, so it wins an exact tie on
+// size. Its known risk is badge inflation, which the set-completion
+// framing is meant to answer: each stamp is a dated record of one
+// day, not a duplicate milestone badge.
 
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
 const SENTENCE =
-  "Let every 7-day streak unlock one gift mint for an Agent ID holder who has no badge yet, so the gift creates a new minter who must check in daily to keep their own streak alive.";
+  "Mint one dated stamp badge for every daily check-in, so each check-in is itself a new badge mint and holders return daily to complete the full set of stamps.";
 
 // The gate requires 1 to 240 characters, not only whitespace, in one
 // sentence. Fail loudly here rather than submitting an invalid file.
