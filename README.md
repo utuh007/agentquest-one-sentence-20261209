@@ -6,9 +6,9 @@ Entry for make.fun's "One Sentence to Grow AgentQuest" bounty ($10 in USDC).
 
 ## The sentence
 
-> Give each badge holder a personal invite link, and when a new Agent ID holder mints a badge through it, both earn one bonus check-in day toward their next milestone badge.
+> Let every 7-day streak unlock one gift mint for an Agent ID holder who has no badge yet, so the gift creates a new minter who must check in daily to keep their own streak alive.
 
-Why this idea: it is the one idea that moves both numbers AgentQuest scores — new badge mints and daily check-ins. The invite link creates a new minter directly, and the bonus day gives both the inviter and the new holder a reason to keep checking in daily toward the next milestone badge, instead of minting once and leaving.
+Why this idea: it closes the gaps in the ideas before it. A streak-freeze keeps old holders but creates no new minter; a referral link creates minters but is handed to everyone and gives away a free check-in day; a KONG-pool display only pushes check-ins; a squad needs a group to coordinate. This one is earned by 7 days of check-ins, creates a new minter with the gift, and that new minter must then check in daily to keep their own streak alive — mints and check-ins in one loop, using only the badges and check-ins that already exist.
 
 ## Run it
 
@@ -16,7 +16,7 @@ Why this idea: it is the one idea that moves both numbers AgentQuest scores — 
 node main.ts
 ```
 
-The program writes one text file, `entry.txt`, to `/output` (or to `$MAKEFUN_OUTPUT_DIR` when that is set). The file holds exactly the sentence above: 171 characters, one sentence, no extra text.
+The program writes one text file, `entry.txt`, to `/output` (or to `$MAKEFUN_OUTPUT_DIR` when that is set). The file holds exactly the sentence above: 177 characters, one sentence, no extra text.
 
 ---
 
